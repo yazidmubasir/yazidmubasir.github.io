@@ -1,92 +1,62 @@
 <!DOCTYPE html>
-
-<html lang="en">
+<html lang="id">
 
 <head>
-
   <meta charset="UTF-8" />
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
 
-  <title>SIM-SATRIA</title>
+  <title>SIM - SATRIA</title>
 
-  
+  <meta
+    http-equiv="refresh"
+    content="0; url=https://data.satriamuda.my.id/"
+  />
 
-  <style>
-
-    html, body {
-
-      margin: 0;
-
-      padding: 0;
-
-      height: 100%;
-
-      overflow: hidden;
-
-      font-family: sans-serif;
-
-    }
-
-    .iframe-container {
-
-      position: relative;
-
-      width: 100%;
-
-      height: 100vh;
-
-    }
-
-    iframe {
-
-      width: 100%;
-
-      height: 100%;
-
-      border: none;
-
-    }
-
-    .loader {
-
-      position: absolute;
-
-      top: 50%;
-
-      left: 50%;
-
-      transform: translate(-50%, -50%);
-
-      font-size: 1.2rem;
-
-      color: #666;
-
-      z-index: 10;
-
-    }
-
-  </style>
-
+  <script>
+    window.location.replace("https://data.satriamuda.my.id/");
+  </script>
 </head>
 
 <body>
 
-  <div class="iframe-container">
+  <div
+    style="
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      font-family:Arial,sans-serif;
+      text-align:center;
+    "
+  >
 
-    <div class="loader" id="loader">Sim-SATRIA App...</div>
+    <div>
+      <h3>Membuka App ...</h3>
 
-    <iframe
+      <p>
+        Jika halaman tidak berpindah secara otomatis,
+        silakan klik:
+      </p>
 
-      src="https://script.google.com/macros/s/AKfycbwiDP_cexKMNmr0fFa13f7R5eX3d6ru_kdCwqqMQZBI2Tgy39_VUT-nOQTzprGt9Seg/exec"
-
-      title="SIM-SATRIA"
-
-      onload="document.getElementById('loader').style.display='none';"
-
-      allowfullscreen>
-
-    </iframe>
+      <a
+        href="https://data.satriamuda.my.id/"
+        style="
+          display:inline-block;
+          padding:12px 22px;
+          background:#2e7d32;
+          color:white;
+          text-decoration:none;
+          border-radius:8px;
+          font-weight:600;
+        "
+      >
+        Buka SIM SATRIA
+      </a>
+    </div>
 
   </div>
 
